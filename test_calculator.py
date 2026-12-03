@@ -19,5 +19,8 @@ def test_divide_uneven():
     result = divide(a,b)
     assert result == 2.5
 
+def test_divide_zero():
+    assert divide(10,0) == "Error"
+
 def test_multiply():
     assert multiply(6,7) == 42
